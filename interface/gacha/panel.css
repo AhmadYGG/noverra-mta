@@ -1,0 +1,50 @@
+/* Gacha-specific styles */
+.tab {
+  padding: 8px 16px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #666;
+  cursor: pointer;
+  border: none;
+  border-bottom: 2px solid transparent;
+  background: none;
+  transition: color .15s, border-color .15s;
+}
+.tab:hover { color: #aaa; }
+.tab.active { color: #ffd700; border-bottom-color: #ffd700; }
+
+.tab-content { display: none; }
+.tab-content.active { display: flex; }
+
+.reel {
+  width: 82px; height: 82px;
+  background: linear-gradient(135deg, #1a1f2e, #0f121c);
+  border: 2px solid rgba(255,215,0,.2);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  font-weight: 700;
+  color: #fff;
+  transition: border-color .2s;
+}
+.reel.spinning { animation: spinReel .1s linear infinite; border-color: #ffd700; }
+
+@keyframes spinReel {
+  0% { opacity: 1; transform: scale(1); }
+  50% { opacity: .7; transform: scale(.95); color: #ffd700; }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+#result { min-height: 30px; }
+
+.h-item {
+  padding: 5px 10px;
+  border-bottom: 1px solid rgba(255,255,255,.04);
+  font-size: 12px;
+  color: #888;
+  animation: slideIn .2s ease;
+}
+.h-item .h-time { color: #666; margin-right: 8px; }
+.h-item .h-name { color: #ffd700; font-weight: 600; }

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<link rel="stylesheet" href="../ui-utils.css">
+<link rel="stylesheet" href="panel.css">
+</head>
+<body>
+<div id="app" class="flex flex-col h-full bg-dark">
+  <!-- Header -->
+  <header class="flex items-center justify-between px-3 py-2" style="border-bottom:1px solid rgba(255,215,0,.15)">
+    <h1 class="text-lg font-bold"><span class="text-yellow">&#127922; GACHA</span> <span class="text-gray">CASINO</span></h1>
+    <button class="btn btn-sm btn-ghost" id="btn-close">CLOSE</button>
+  </header>
+
+  <!-- Tabs -->
+  <nav class="flex px-3 bg-darker">
+    <button class="tab active" data-tab="spin">SPIN</button>
+    <button class="tab" data-tab="history">HISTORY</button>
+  </nav>
+
+  <!-- Spin Tab -->
+  <section class="tab-content active flex flex-col items-center p-4 overflow-auto" id="tab-spin">
+    <div class="text-sm text-gray mb-3">SPIN: $<span id="cost-val" class="text-yellow font-bold">500</span></div>
+    <div id="slot-machine" class="flex flex-col items-center">
+      <div id="reels" class="flex gap-2 mb-3">
+        <div class="reel" id="reel-1">?</div>
+        <div class="reel" id="reel-2">?</div>
+        <div class="reel" id="reel-3">?</div>
+      </div>
+      <button class="btn btn-lg btn-gold font-bold tracking-wide" id="btn-spin">SPIN!</button>
+    </div>
+    <div id="result" class="mt-3 text-lg font-bold text-center min-h-6 animate-slide"></div>
+  </section>
+
+  <!-- History Tab -->
+  <section class="tab-content flex flex-col p-3 overflow-auto" id="tab-history">
+    <div id="history-list" class="flex flex-col"></div>
+  </section>
+</div>
+<script src="../bridge.js"></script>
+<script src="panel.js"></script>
+</body>
+</html>

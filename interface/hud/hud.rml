@@ -1,0 +1,97 @@
+<rml>
+<head>
+    <link type="text/rcss" href="hud.rcss" />
+</head>
+<body>
+    <div id="hud-container">
+        <!-- Server Info - Top Left -->
+        <div id="server-info">
+            <div class="name">MOCHI RP</div>
+            <div id="player-name"></div>
+        </div>
+
+        <!-- Stats - Top Right -->
+        <div id="stats">
+            <div class="stat-row">
+                <span class="label">CASH</span>
+                <span class="value cash" id="cash">$0</span>
+            </div>
+            <div class="stat-row">
+                <span class="label">BANK</span>
+                <span class="value bank" id="bank">$0</span>
+            </div>
+            <div class="stat-row">
+                <span class="label">JOB</span>
+                <span class="value job" id="job">-</span>
+            </div>
+        </div>
+
+        <!-- Status Bars - Bottom Left -->
+        <div id="hud-bars">
+            <div class="bar-container">
+                <div class="bar-label">HEALTH</div>
+                <div class="bar-track">
+                    <div class="bar-fill health" id="health-fill" style="width: 100%;"></div>
+                    <div class="bar-text" id="health-text">100</div>
+                </div>
+            </div>
+            <div class="bar-container">
+                <div class="bar-label">ARMOR</div>
+                <div class="bar-track">
+                    <div class="bar-fill armor" id="armor-fill" style="width: 0%;"></div>
+                    <div class="bar-text" id="armor-text">0</div>
+                </div>
+            </div>
+            <div class="bar-container">
+                <div class="bar-label" id="hunger-label">HUNGER</div>
+                <div class="bar-track">
+                    <div class="bar-fill hunger" id="hunger-fill" style="width: 100%;"></div>
+                    <div class="bar-text" id="hunger-text">100</div>
+                </div>
+            </div>
+            <div class="bar-container">
+                <div class="bar-label" id="thirst-label">THIRST</div>
+                <div class="bar-track">
+                    <div class="bar-fill thirst" id="thirst-fill" style="width: 100%;"></div>
+                    <div class="bar-text" id="thirst-text">100</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Vehicle Info - Speedometer (hidden by default) -->
+        <div id="vehicle-info">
+            <div class="veh-top">
+                <span class="plate" id="veh-plate">-</span>
+                <span class="veh-state" id="veh-lock">UNLOCKED</span>
+            </div>
+            <div class="speed-area">
+                <span class="speed" id="veh-speed">0</span>
+                <span class="speed-unit">KM/H</span>
+            </div>
+            <div class="veh-bottom">
+                <span class="rpm-bar" id="veh-rpm-bar"><span class="rpm-fill" id="veh-rpm-fill"></span></span>
+                <span class="veh-meta">
+                    <span id="veh-rpm-text">RPM 0</span>
+                    <span id="veh-gear">N</span>
+                    <span id="veh-fuel">⛽ 100%</span>
+                </span>
+            </div>
+        </div>
+
+        <!-- 3D Interaction Labels Container -->
+        <div id="interaction-labels"></div>
+
+        <!-- Bottom Right -->
+        <div id="bottom-right">
+            <div class="player-id" id="player-id"></div>
+            <div class="help-text" id="help-text">F2 Help | /apanel Admin</div>
+        </div>
+
+        <!-- Wanted Alert -->
+        <div id="wanted">WANTED</div>
+
+        <!-- Notifications -->
+        <div id="notifications"></div>
+    </div>
+</body>
+</rml>

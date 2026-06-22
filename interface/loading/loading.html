@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Loading</title>
+    <link rel="stylesheet" href="loading.css" />
+</head>
+<body>
+    <video id="bg-video" autoplay muted loop playsinline></video>
+    <div id="bg-youtube-wrap"><div id="bg-youtube"></div></div>
+    <div id="bg-canvas"></div>
+    <div id="overlay"></div>
+
+    <div id="container">
+        <div id="logo-area">
+            <div id="logo-ring"><span id="logo-icon">◆</span></div>
+            <h1 id="server-name">Mochi Roleplay</h1>
+            <p id="tagline">Loading your experience...</p>
+        </div>
+
+        <div id="progress-wrap">
+            <div id="progress-bar"><div id="progress-fill"></div></div>
+            <p id="status-text">Initializing...</p>
+        </div>
+
+        <div id="tips-area">
+            <p id="tips-text"></p>
+        </div>
+    </div>
+
+    <div id="social-bar">
+        <a class="social-link" data-href="https://discord.gg/mochirp" title="Discord">◆</a>
+        <a class="social-link" data-href="https://youtube.com/@mochirp" title="YouTube">▶</a>
+        <a class="social-link" data-href="https://instagram.com/mochirp" title="Instagram">◉</a>
+        <a class="social-link" data-href="https://mochirp.com" title="Website">◎</a>
+    </div>
+
+    <div id="version">v3.0.0</div>
+    <script src="loading.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+/* Inventory-specific styles */
+.equip-slot {
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(255,255,255,.06);
+  border-radius: 6px;
+  padding: 6px;
+  min-height: 52px;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color .15s, background .15s;
+}
+.equip-slot.droppable, .equip-slot:hover {
+  border-color: #2a7de1;
+  background: rgba(42,125,225,.08);
+}
+.esi {
+  font-size: 10px;
+  color: #fff;
+  word-break: break-all;
+}
+
+.cell {
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(255,255,255,.06);
+  border-radius: 6px;
+  aspect-ratio: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: relative;
+  transition: border-color .15s, background .15s;
+  min-height: 56px;
+}
+.cell:hover { border-color: #2a7de1; background: rgba(42,125,225,.08); }
+.cell.has-item { background: rgba(42,125,225,.06); border-color: rgba(42,125,225,.2); }
+.cell.drag-over { border-color: #4fc3f7; background: rgba(79,195,247,.12); }
+.cell.equipped { border-color: #ce93d8; background: rgba(206,147,216,.08); }
+.cell .iname { font-size: 10px; color: #fff; text-align: center; padding: 0 2px; line-height: 1.2; }
+.cell .iqty { position: absolute; bottom: 2px; right: 4px; font-size: 9px; color: #888; }

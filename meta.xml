@@ -1,0 +1,150 @@
+<meta>
+    <info author="Mochi Development" name="Mochi Roleplay" description="Modern FiveM-like Roleplay Server for MTA:SA" type="gamemode" version="2.0.0" />
+    <voice>true</voice>
+
+    <!-- Core Layer - Engine / Framework -->
+    <script src="core/s-utils.lua" type="server" />
+    <script src="core/s-logger.lua" type="server" />
+    <script src="core/s-config.lua" type="server" />
+    <script src="core/s-module.lua" type="server" />
+    <script src="core/s-database.lua" type="server" />
+    <script src="core/s-eventbus.lua" type="server" />
+    <script src="core/c-core.lua" type="client" />
+
+    <!-- Shared Layer -->
+    <script src="shared/constants.lua" type="server" />
+    <script src="shared/functions.lua" type="server" />
+    <script src="shared/constants.lua" type="client" />
+    <script src="shared/functions.lua" type="client" />
+
+    <!-- Business Layer - Auth & Characters -->
+    <script src="business/auth/s-auth.lua" type="server" />
+    <script src="business/auth/c-auth.lua" type="client" />
+    <script src="business/characters/s-characters.lua" type="server" />
+    <script src="business/characters/c-characters.lua" type="client" />
+
+    <!-- Business Layer - Economy -->
+    <script src="business/economy/s-economy.lua" type="server" />
+
+    <!-- Business Layer - Status (Hunger/Thirst) -->
+    <script src="business/status/s-status.lua" type="server" />
+
+    <!-- Business Layer - Inventory -->
+    <script src="business/inventory/s-inventory.lua" type="server" />
+
+    <!-- Business Layer - Vehicles -->
+    <script src="business/vehicles/s-vehicles.lua" type="server" />
+
+    <!-- Business Layer - Housing -->
+    <script src="business/housing/s-housing.lua" type="server" />
+
+    <!-- Business Layer - Jobs -->
+    <script src="business/jobs/s-jobs.lua" type="server" />
+
+    <!-- Business Layer - Emergency Services -->
+    <script src="business/emergency/s-police.lua" type="server" />
+    <script src="business/emergency/s-ems.lua" type="server" />
+
+    <!-- Business Layer - Admin -->
+    <script src="business/admin/s-admin.lua" type="server" />
+
+    <!-- Business Layer - Phone -->
+    <script src="business/phone/s-phone.lua" type="server" />
+
+    <!-- Business Layer - Clothing -->
+    <script src="business/clothing/s-clothing.lua" type="server" />
+
+    <!-- Business Layer - Gacha -->
+    <script src="business/gacha/s-gacha.lua" type="server" />
+
+    <!-- Business Layer - Shops -->
+    <script src="business/shops/s-shops.lua" type="server" />
+
+    <!-- Business Layer - Bans -->
+    <script src="business/bans/s-bans.lua" type="server" />
+
+    <!-- Business Layer - Voice -->
+    <script src="business/voice/s-voice.lua" type="server" />
+
+    <!-- Interface Layer - Server Events -->
+    <script src="interface/events/s-events.lua" type="server" />
+    <script src="interface/events/c-events.lua" type="client" />
+
+    <!-- Interface Layer - Server Commands -->
+    <script src="interface/commands/s-commands.lua" type="server" />
+    <script src="interface/commands/c-commands.lua" type="client" />
+
+    <!-- Interface Layer - Server Exports -->
+    <script src="interface/exports.lua" type="server" />
+
+    <!-- Interface Layer - Bridge (must be first for CEF panels) -->
+    <script src="interface/c-bridge.lua" type="client" />
+
+    <!-- Interface Layer - Admin Panel -->
+    <script src="interface/s-admin_panel.lua" type="server" />
+    <script src="interface/c-admin_panel.lua" type="client" />
+
+    <!-- Interface Layer - Inventory -->
+    <script src="interface/c-inventory.lua" type="client" />
+
+    <!-- Interface Layer - Target System -->
+    <script src="interface/s-target.lua" type="server" />
+    <script src="interface/c-target.lua" type="client" />
+
+    <!-- Interface Layer - Client Core -->
+    <script src="interface/c-disable_defaults.lua" type="client" />
+    <script src="interface/c-camera.lua" type="client" />
+    <script src="interface/c-voice.lua" type="client" />
+    <script src="interface/c-hud.lua" type="client" />
+    <script src="interface/c-loading.lua" type="client" />
+    <script src="interface/c-bgm.lua" type="client" />
+    <script src="interface/c-gacha.lua" type="client" />
+    <script src="interface/c-shops.lua" type="client" />
+
+    <!-- Shared Bridge JS (included by all CEF HTML) -->
+    <file src="interface/bridge.js" />
+
+    <!-- Shared UI Utility CSS (Tailwind-style) -->
+    <file src="interface/ui-utils.css" />
+
+    <!-- Gacha CEF Files -->
+    <file src="interface/gacha/panel.html" />
+    <file src="interface/gacha/panel.js" />
+    <file src="interface/gacha/panel.css" />
+    <browser src="interface/gacha/panel.html" />
+
+    <!-- Phone CEF Files -->
+    <file src="interface/phone/panel.html" />
+    <file src="interface/phone/panel.js" />
+    <file src="interface/phone/panel.css" />
+    <browser src="interface/phone/panel.html" />
+
+    <!-- Shops CEF Files -->
+    <file src="interface/shops/panel.html" />
+    <file src="interface/shops/panel.js" />
+    <file src="interface/shops/panel.css" />
+    <browser src="interface/shops/panel.html" />
+
+    <!-- Loading Screen CEF Files -->
+    <file src="interface/loading/loading.html" />
+    <file src="interface/loading/loading.js" />
+    <file src="interface/loading/loading.css" />
+
+    <!-- BGM Player CEF Files -->
+    <file src="interface/bgm/bgm.html" />
+    <file src="interface/bgm/bgm.js" />
+    <file src="interface/bgm/bgm.css" />
+
+    <!-- Target / Third-Eye CEF Files -->
+    <file src="interface/target/target.html" />
+    <file src="interface/target/target.js" />
+    <file src="interface/target/target.css" />
+
+    <!-- Main Entry Point (must be last) -->
+    <script src="main.lua" type="server" />
+
+    <!-- Settings -->
+    <settings>
+        <setting name="#maxplayers" value="100" />
+    </settings>
+</meta>

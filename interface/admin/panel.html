@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<link rel="stylesheet" href="../ui-utils.css">
+<link rel="stylesheet" href="panel.css">
+</head>
+<body>
+    <div id="root">
+        <!-- Header -->
+        <div id="header">
+            <div class="hleft">
+                <span class="title">MOCHI <span class="accent">ADMIN</span></span>
+                <span class="badge" id="admin-badge">Loading...</span>
+            </div>
+            <div class="hright">
+                <div class="close-btn" id="btn-close">ESC CLOSE</div>
+            </div>
+        </div>
+
+        <!-- Tabs -->
+        <div id="tabs">
+            <div class="tab active" data-tab="players">PLAYERS</div>
+            <div class="tab" data-tab="logs">LOGS</div>
+            <div class="tab" data-tab="info">SERVER</div>
+            <div class="tab" data-tab="metrics">METRICS</div>
+            <div class="tab" data-tab="bans">BANS</div>
+            <div class="tab" data-tab="announce">ANNOUNCE</div>
+            <div class="tab" data-tab="resources">RESOURCES</div>
+        </div>
+
+        <!-- Tab: Players -->
+        <div class="tab-content active" id="tab-players">
+            <div class="search-row">
+                <input type="text" id="search-input" placeholder="Search by name..." />
+                <span class="count" id="player-count">0 online</span>
+            </div>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr><th>NAME</th><th>ACCOUNT</th><th>PING</th><th>LVL</th></tr>
+                    </thead>
+                    <tbody id="players-body"></tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Tab: Logs -->
+        <div class="tab-content" id="tab-logs">
+            <div class="toolbar">
+                <select id="log-filter">
+                    <option value="all">All Actions</option>
+                    <option value="kick">Kicks</option>
+                    <option value="ban">Bans</option>
+                    <option value="warn">Warns</option>
+                    <option value="freeze">Freezes</option>
+                    <option value="slay">Slays</option>
+                    <option value="setadmin">Admin Changes</option>
+                </select>
+                <div class="btn" id="btn-refresh-logs">REFRESH</div>
+            </div>
+            <div id="logs-list"></div>
+        </div>
+
+        <!-- Tab: Info -->
+        <div class="tab-content" id="tab-info">
+            <div class="info-grid">
+                <div class="irow"><span class="ilbl">Server</span><span class="ival" id="info-name">-</span></div>
+                <div class="irow"><span class="ilbl">Version</span><span class="ival" id="info-version">-</span></div>
+                <div class="irow"><span class="ilbl">Players</span><span class="ival" id="info-players">-</span></div>
+                <div class="irow"><span class="ilbl">Uptime</span><span class="ival" id="info-uptime">-</span></div>
+                <div class="irow"><span class="ilbl">Database</span><span class="ival" id="info-db">-</span></div>
+                <div class="irow"><span class="ilbl">Admin Level</span><span class="ival accent" id="info-admin">-</span></div>
+            </div>
+
+        </div>
+
+        <!-- Tab: Metrics -->
+        <div class="tab-content" id="tab-metrics">
+            <div class="metric-header">
+                <span class="metric-title">PLAYER COUNT</span>
+                <span class="metric-current" id="metric-current">0</span>
+            </div>
+            <div class="metric-chart-wrap">
+                <canvas id="metric-chart"></canvas>
+            </div>
+            <div class="metric-footer">
+                <span class="metric-label">Real-time · 10 min rolling</span>
+                <span class="metric-peak">Peak: <strong id="metric-peak">0</strong></span>
+            </div>
+        </div>
+
+        <!-- Tab: Bans -->
+        <div class="tab-content" id="tab-bans">
+            <div class="toolbar">
+                <div class="res-search">
+                    <input type="text" id="ban-search" placeholder="Search bans (ID/IP/serial/reason)..." />
+                </div>
+                <span class="count" id="ban-count">0 bans</span>
+                <div class="btn primary" id="btn-refresh-bans">REFRESH</div>
+            </div>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr><th>ID</th><th>ACCOUNT</th><th>IP</th><th>SERIAL</th><th>ADMIN</th><th>REASON</th><th>DATE</th><th>EXPIRES</th><th>ACTIONS</th></tr>
+                    </thead>
+                    <tbody id="bans-body"></tbody>
+                </table>
+            </div>
+            <div class="pagination" id="ban-pagination"></div>
+        </div>
+
+        <!-- Tab: Announce -->
+        <div class="tab-content" id="tab-announce">
+            <div class="ann-section">
+                <label class="ann-label">MESSAGE</label>
+                <textarea id="announce-msg" placeholder="Write your announcement..." maxlength="500"></textarea>
+                <div class="ann-char"><span id="announce-chars">0</span> / 500</div>
+            </div>
+            <div class="ann-section">
+                <label class="ann-label">COLOR</label>
+                <div class="ann-colors" id="announce-colors">
+                    <div class="ac-swatch" data-r="255" data-g="255" data-b="255" style="background:#ffffff"></div>
+                    <div class="ac-swatch" data-r="255" data-g="68" data-b="68" style="background:#ff4444"></div>
+                    <div class="ac-swatch" data-r="68" data-g="255" data-b="68" style="background:#44ff44"></div>
+                    <div class="ac-swatch" data-r="68" data-g="136" data-b="255" style="background:#4488ff"></div>
+                    <div class="ac-swatch" data-r="255" data-g="215" data-b="0" style="background:#ffd700"></div>
+                    <div class="ac-swatch" data-r="255" data-g="68" data-b="255" style="background:#ff44ff"></div>
+                    <div class="ac-swatch" data-r="255" data-g="136" data-b="0" style="background:#ff8800"></div>
+                    <div class="ac-swatch" data-r="0" data-g="188" data-b="212" style="background:#00bcd4"></div>
+                </div>
+            </div>
+            <div class="ann-section">
+                <label class="ann-label">PREFIX</label>
+                <div class="ann-prefixes" id="announce-prefixes">
+                    <div class="ap-item active" data-prefix="[ANNOUNCEMENT]">ANNOUNCEMENT</div>
+                    <div class="ap-item" data-prefix="[SERVER]">SERVER</div>
+                    <div class="ap-item" data-prefix="[NEWS]">NEWS</div>
+                    <div class="ap-item" data-prefix="">NONE</div>
+                </div>
+            </div>
+            <div class="ann-section">
+                <label class="ann-label">PREVIEW</label>
+                <div class="ann-preview" id="announce-preview">Preview will appear here...</div>
+            </div>
+            <div class="btn primary ann-send" id="btn-announce-send">BROADCAST TO ALL PLAYERS</div>
+        </div>
+
+        <!-- Tab: Resources -->
+        <div class="tab-content" id="tab-resources">
+            <div class="toolbar">
+                <div class="res-search">
+                    <input type="text" id="res-search" placeholder="Filter resources..." />
+                </div>
+                <span class="count" id="res-count">0 resources</span>
+                <div class="btn primary" id="btn-refresh-resources">REFRESH</div>
+            </div>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr><th>RESOURCE</th><th>STATUS</th><th>VERSION</th><th>AUTHOR</th><th>ACTIONS</th></tr>
+                    </thead>
+                    <tbody id="resources-body"></tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Modal -->
+        <div id="modal-overlay">
+            <div id="modal-box">
+                <div id="modal-title"></div>
+                <div id="modal-body"></div>
+                <div class="btn-row" id="modal-buttons"></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast-container"></div>
+
+    <script src="chart.min.js"></script>
+    <script src="../bridge.js"></script>
+    <script src="panel.js"></script>
+</body>
+</html>

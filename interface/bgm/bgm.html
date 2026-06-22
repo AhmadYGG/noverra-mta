@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BGM</title>
+    <link rel="stylesheet" href="bgm.css" />
+</head>
+<body>
+    <div id="bgm-panel">
+        <div id="bgm-header">
+            <span id="bgm-icon">♪</span>
+            <span id="bgm-title">No Track</span>
+            <button id="bgm-toggle">▶</button>
+        </div>
+        <div id="bgm-body">
+            <div id="bgm-progress"><div id="bgm-progress-fill"></div></div>
+            <div id="bgm-volume-wrap">
+                <span id="bgm-vol-icon">♬</span>
+                <input type="range" id="bgm-volume" min="0" max="100" value="60" />
+                <span id="bgm-vol-label">60%</span>
+            </div>
+        </div>
+    </div>
+    <audio id="bgm-audio" loop preload="auto"></audio>
+    <script src="bgm.js"></script>
+</body>
+</html>

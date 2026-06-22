@@ -1,0 +1,94 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #fff;
+    overflow: hidden;
+    background: transparent !important;
+}
+
+#cash {
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #66bb6a;
+    text-shadow: 0 0 10px rgba(0,0,0,0.8);
+}
+#bank {
+    position: fixed;
+    top: 52px;
+    right: 30px;
+    font-size: 16px;
+    color: #42a5f5;
+    text-shadow: 0 0 10px rgba(0,0,0,0.8);
+}
+
+#bars {
+    position: fixed;
+    bottom: 30px;
+    left: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.bar-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 18px;
+}
+.bar-label {
+    font-size: 10px;
+    font-weight: bold;
+    width: 50px;
+    text-align: right;
+    text-shadow: 0 0 6px rgba(0,0,0,0.9);
+}
+.bar-track {
+    width: 170px;
+    height: 14px;
+    background: rgba(0,0,0,0.6);
+    border-radius: 3px;
+    overflow: hidden;
+}
+.bar-fill {
+    height: 100%;
+    border-radius: 3px;
+    transition: width 0.15s ease;
+}
+.bar-val {
+    font-size: 11px;
+    font-weight: bold;
+    width: 30px;
+    text-shadow: 0 0 6px rgba(0,0,0,0.9);
+}
+#health-fill { background: linear-gradient(90deg, #f44336, #ef5350); }
+#armor-fill  { background: linear-gradient(90deg, #1e88e5, #42a5f5); }
+#hunger-fill { background: linear-gradient(90deg, #f57c00, #ffa726); }
+#thirst-fill { background: linear-gradient(90deg, #00897b, #26a69a); }
+
+#voice {
+    position: fixed;
+    bottom: 120px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(30, 180, 70, 0.85);
+    padding: 6px 30px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+#speed {
+    position: fixed;
+    bottom: 145px;
+    left: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #4fc3f7;
+    text-shadow: 0 0 12px rgba(0,0,0,0.9);
+}
+
+.hidden { display: none !important; }

@@ -1,0 +1,127 @@
+/* Phone-specific styles */
+.page { display: none; flex-direction: column; height: 100%; }
+.page.active { display: flex; animation: fadeIn .2s ease; }
+
+.page-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  font-size: 14px;
+  border-bottom: 1px solid rgba(255,255,255,.06);
+}
+.back-btn, .add-btn {
+  cursor: pointer;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 16px;
+  background: none;
+  border: none;
+  color: #2a7de1;
+}
+.back-btn:hover, .add-btn:hover { background: rgba(255,255,255,.08); }
+
+/* App buttons */
+.app-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 10px;
+  color: #ccc;
+  background: none;
+  border: none;
+  transition: background .15s;
+}
+.app-btn:hover { background: rgba(42,125,225,.1); }
+.app-btn .icon {
+  font-size: 24px;
+  width: 46px; height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(42,125,225,.1);
+  border-radius: 12px;
+}
+
+/* Notifications */
+.notif {
+  padding: 6px 10px;
+  background: rgba(255,255,255,.04);
+  border-radius: 6px;
+  font-size: 11px;
+  margin-bottom: 4px;
+  animation: slideIn .2s ease;
+  border-left: 3px solid #2a7de1;
+}
+
+/* Contacts */
+.contact {
+  padding: 8px 12px;
+  border-bottom: 1px solid rgba(255,255,255,.04);
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  transition: background .15s;
+}
+.contact:hover { background: rgba(42,125,225,.06); }
+.contact .cname { color: #fff; font-weight: 600; }
+.contact .cnum { color: #888; }
+
+/* SMS list */
+.sms-item {
+  padding: 8px 12px;
+  border-bottom: 1px solid rgba(255,255,255,.04);
+  cursor: pointer;
+  transition: background .15s;
+}
+.sms-item:hover { background: rgba(42,125,225,.06); }
+.sms-item .ssender { color: #fff; font-weight: 600; font-size: 12px; }
+.sms-item .spreview { color: #888; font-size: 10px; }
+
+/* Conversation */
+.msg {
+  max-width: 82%;
+  padding: 6px 12px;
+  border-radius: 10px;
+  margin-bottom: 5px;
+  font-size: 12px;
+  word-break: break-word;
+  animation: fadeIn .15s ease;
+  line-height: 1.4;
+}
+.msg.mine {
+  margin-left: auto;
+  background: #2a7de1;
+  color: #fff;
+  border-bottom-right-radius: 3px;
+}
+.msg.theirs {
+  margin-right: auto;
+  background: rgba(255,255,255,.07);
+  color: #e0e0e0;
+  border-bottom-left-radius: 3px;
+}
+
+/* Dialer */
+.dbtn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  background: rgba(255,255,255,.04);
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 20px;
+  color: #fff;
+  min-height: 50px;
+  border: none;
+  transition: background .15s;
+}
+.dbtn:hover { background: rgba(255,255,255,.1); }
+.dbtn small { font-size: 8px; color: #666; line-height: 1; }

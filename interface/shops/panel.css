@@ -1,0 +1,41 @@
+/* Shop-specific styles */
+.tab {
+  padding: 8px 16px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #666;
+  cursor: pointer;
+  border: none;
+  border-bottom: 2px solid transparent;
+  background: none;
+  transition: color .15s, border-color .15s;
+}
+.tab:hover { color: #aaa; }
+.tab.active { color: #fff; border-bottom-color: #2a7de1; background: rgba(42,125,225,.06); }
+
+#items-grid {
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 8px;
+}
+
+.item-card {
+  background: rgba(255,255,255,.03);
+  border: 1px solid rgba(255,255,255,.06);
+  border-radius: 10px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: border-color .15s, background .15s;
+  animation: fadeIn .2s ease;
+}
+.item-card:hover { border-color: #2a7de1; background: rgba(42,125,225,.06); }
+.item-card .iname { font-size: 13px; font-weight: 600; color: #fff; text-align: center; }
+.item-card .icat { font-size: 9px; color: #666; text-transform: uppercase; letter-spacing: 1px; }
+.item-card .iprice { font-size: 15px; color: #4fc3f7; font-weight: 700; }
+
+.buy-info { padding: 4px 0; display: flex; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,.04); }
+.buy-info .bil { color: #888; font-size: 11px; }
+.buy-info .biv { color: #fff; font-size: 13px; font-weight: 500; }

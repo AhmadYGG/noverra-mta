@@ -1,0 +1,324 @@
+[15:40:43][FATAL][DB] MySQL connection failed: nil
+[15:40:43][ERROR][DB] No database connection for query: SELECT * FROM properties
+[15:42:58][FATAL][DB] MySQL connection failed: nil
+[15:42:58][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[15:42:58][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[15:42:58][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[15:42:58][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[15:42:58][ERROR][DB] No database connection for query: SELECT * FROM properties
+[15:44:20][FATAL][DB] MySQL connection failed: nil
+[15:44:20][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[15:44:21][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[15:44:21][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[15:44:21][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[15:44:21][ERROR][DB] No database connection for query: SELECT * FROM bans WHERE active = 1 AND (expires_at = 0 OR expires_at > ?)
+[15:44:21][ERROR][DB] No database connection for query: SELECT * FROM properties
+[15:49:01][FATAL][DB] MySQL connection failed: nil
+[15:49:01][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[15:49:01][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[15:49:01][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[15:49:01][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[15:49:01][ERROR][DB] No database connection for query: SELECT * FROM bans WHERE active = 1 AND (expires_at = 0 OR expires_at > ?)
+[15:49:01][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[15:49:01][ERROR][DB] No database connection for query: SELECT * FROM properties
+[15:52:23][FATAL][DB] MySQL connection failed: nil
+[15:52:23][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[15:52:23][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[15:52:23][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[15:52:23][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[15:52:23][ERROR][DB] No database connection for query: SELECT * FROM bans WHERE active = 1 AND (expires_at = 0 OR expires_at > ?)
+[15:52:23][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[15:52:23][ERROR][DB] No database connection for query: SELECT * FROM properties
+[15:57:48][ERROR][DB] No database connection for query: SELECT 1 FROM accounts WHERE username = ? LIMIT 1
+[15:57:49][ERROR][DB] No database connection for exec: INSERT INTO accounts (username, last_login, password, last_ip, created_at, email) VALUES (?, ?, ?, ?, ?, ?)
+[15:57:51][ERROR][DB] No database connection for query: SELECT 1 FROM accounts WHERE username = ? LIMIT 1
+[15:57:51][ERROR][DB] No database connection for exec: INSERT INTO accounts (username, last_login, password, last_ip, created_at, email) VALUES (?, ?, ?, ?, ?, ?)
+[15:57:52][ERROR][DB] No database connection for query: SELECT 1 FROM accounts WHERE username = ? LIMIT 1
+[15:57:52][ERROR][DB] No database connection for exec: INSERT INTO accounts (username, last_login, password, last_ip, created_at, email) VALUES (?, ?, ?, ?, ?, ?)
+[15:58:09][ERROR][DB] No database connection for query: SELECT * FROM accounts WHERE username = ? AND password = ?
+[16:03:39][FATAL][DB] MySQL connection failed: nil (host=127.0.0.1 port=3306 db=mochimta user=root)
+[16:03:39][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[16:03:39][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[16:03:39][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[16:03:39][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[16:03:39][ERROR][DB] No database connection for query: SELECT * FROM bans WHERE active = 1 AND (expires_at = 0 OR expires_at > ?)
+[16:03:39][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[16:03:39][ERROR][DB] No database connection for query: SELECT * FROM properties
+[16:07:18][ERROR][DB] No database connection for query: SELECT 1 FROM accounts WHERE username = ? LIMIT 1
+[16:07:19][ERROR][DB] No database connection for exec: INSERT INTO accounts (username, last_login, password, last_ip, created_at, email) VALUES (?, ?, ?, ?, ?, ?)
+[16:18:39][ERROR][DB] No database connection for exec: INSERT INTO server_stats (player_count, timestamp) VALUES (?, ?)
+[16:22:39][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[16:22:39][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[16:22:39][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[16:22:39][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[16:22:39][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[16:27:44][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[16:27:44][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[16:27:44][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[16:27:44][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[16:27:44][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[16:35:12][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[16:35:12][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[16:35:12][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[16:35:12][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[16:35:12][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[16:48:32][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[16:48:32][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[16:48:32][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[16:48:32][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[16:48:32][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[16:55:22][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[16:55:22][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[16:55:22][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[16:55:22][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[16:55:22][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[17:08:55][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[17:08:55][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[17:08:55][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[17:08:55][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[17:08:55][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[17:15:47][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[17:15:47][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[17:15:47][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[17:15:47][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[17:15:47][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[17:18:53][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[17:18:53][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[17:18:53][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[17:18:53][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[17:18:53][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[17:27:10][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[17:27:10][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[17:27:10][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[17:27:10][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[17:27:10][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[17:34:55][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[17:34:55][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[17:34:55][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[17:34:55][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[17:34:55][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[17:48:50][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[17:48:50][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[17:48:50][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[17:48:50][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[17:48:50][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[18:00:17][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[18:00:17][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[18:00:18][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[18:00:18][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[18:00:18][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[18:08:42][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[18:08:42][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[18:08:42][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[18:08:42][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[18:08:42][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[18:12:29][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[18:12:29][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[18:12:30][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[18:12:30][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[18:12:30][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[18:17:21][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[18:17:21][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[18:17:21][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[18:17:21][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[18:17:21][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[18:22:12][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[18:22:12][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[18:22:12][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[18:22:12][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[18:22:12][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[18:26:23][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[18:26:24][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[18:26:24][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[18:26:24][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[18:26:24][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[18:30:54][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[18:30:54][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[18:30:54][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[18:30:54][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[18:30:54][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[18:34:20][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[18:34:20][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[18:34:20][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[18:34:20][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[18:34:20][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[18:36:59][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[18:36:59][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[18:36:59][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[18:36:59][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[18:36:59][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[18:43:15][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[18:43:15][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[18:43:15][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[18:43:15][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[18:43:15][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[18:48:47][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[18:48:47][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[18:48:47][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[18:48:47][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[18:48:47][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[18:55:00][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[18:55:00][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[18:55:00][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[18:55:00][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[18:55:00][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[18:58:08][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[18:58:08][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[18:58:08][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[18:58:08][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[18:58:08][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[19:05:27][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[19:05:27][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[19:05:27][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[19:05:27][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[19:05:27][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[19:08:09][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[19:08:09][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[19:08:09][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[19:08:09][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[19:08:09][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[19:14:06][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[19:14:06][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[19:14:07][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[19:14:07][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[19:14:07][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[19:17:51][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[19:17:51][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[19:17:52][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[19:17:52][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[19:17:52][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[19:22:31][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[19:22:31][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[19:22:31][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[19:22:31][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[19:22:31][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[19:25:41][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[19:25:41][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[19:25:41][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[19:25:41][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[19:25:41][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[19:35:23][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[19:35:23][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[19:35:23][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[19:35:23][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[19:35:23][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[19:43:56][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[19:43:56][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[19:43:56][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[19:43:56][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[19:43:56][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[19:47:25][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[19:47:25][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[19:47:25][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[19:47:25][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[19:47:25][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[19:51:12][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[19:51:12][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[19:51:13][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[19:51:13][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[19:51:13][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[19:58:42][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[19:58:42][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[19:58:42][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[19:58:42][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[19:58:42][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[20:07:40][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[20:07:40][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[20:07:40][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[20:07:40][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[20:07:40][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[20:15:31][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[20:15:31][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[20:15:32][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[20:15:32][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[20:15:32][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[20:21:00][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[20:21:00][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[20:21:00][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[20:21:00][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[20:21:00][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[20:27:25][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[20:27:25][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[20:27:25][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[20:27:25][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[20:27:25][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[20:31:47][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[20:31:47][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[20:31:47][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[20:31:47][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[20:31:47][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[20:35:28][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[20:35:28][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[20:35:28][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[20:35:28][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[20:35:28][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[20:38:38][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[20:38:38][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[20:38:39][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[20:38:39][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[20:38:39][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[20:42:21][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[20:42:21][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[20:42:21][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[20:42:21][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[20:42:21][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[20:51:17][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[20:51:17][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[20:51:17][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[20:51:17][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[20:51:18][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[20:57:52][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[20:57:52][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[20:57:52][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[20:57:52][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[20:57:52][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[21:24:10][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[21:24:10][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[21:24:10][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[21:24:10][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[21:24:11][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[21:45:31][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[21:45:31][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[21:45:31][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[21:45:31][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[21:45:32][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[21:52:03][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[21:52:03][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[21:52:03][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[21:52:03][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[21:52:03][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[21:55:01][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[21:55:01][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[21:55:01][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[21:55:01][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[21:55:01][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[21:59:13][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[21:59:14][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[21:59:14][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[21:59:14][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[21:59:14][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[22:04:59][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[22:05:00][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[22:05:00][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[22:05:00][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[22:05:00][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[22:25:36][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[22:25:36][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[22:25:37][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[22:25:37][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[22:25:38][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[22:54:15][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[22:54:15][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[22:54:15][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[22:54:15][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[22:54:15][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[23:07:08][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[23:07:08][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[23:07:09][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[23:07:09][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[23:07:09][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
+[23:42:19][ERROR][MODULE] Module 'characters' not loaded, cannot start
+[23:42:19][ERROR][MODULE] Module 'inventory' not loaded, cannot start
+[23:42:20][ERROR][MODULE] Module 'economy' not loaded, cannot start
+[23:42:20][ERROR][MODULE] Module 'auth' not loaded, cannot start
+[23:42:20][WARN][VOICE] Voice is not enabled on this server. Add <voice>true</voice> to meta.xml
