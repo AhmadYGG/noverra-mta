@@ -165,7 +165,40 @@ function Inventory.moveItem(charId, itemId, toSlot)
     return true
 end
 
-function Inventory.equipItem(charId, itemId, equipSlot)
+-- Weapon ID mapping: item_name -> MTA weapon ID
+local WEAPON_MAP = {
+    ["colt 45"] = 22, ["colt45"] = 22, ["pistol"] = 22,
+    ["silenced pistol"] = 23, ["silenced"] = 23,
+    ["desert eagle"] = 24, ["deagle"] = 24,
+    ["shotgun"] = 25,
+    ["combat shotgun"] = 26, ["sawnoff"] = 26,
+    ["mp5"] = 29,
+    ["ak-47"] = 30, ["ak47"] = 30, ["ak"] = 30,
+    ["m4"] = 31, ["m4a1"] = 31,
+    ["tec-9"] = 32, ["tec9"] = 32,
+    ["rifle"] = 33,
+    ["sniper rifle"] = 34, ["sniper"] = 34,
+    ["rocket launcher"] = 35, ["rpg"] = 35,
+    ["minigun"] = 38,
+    ["grenade"] = 16,
+    ["molotov"] = 18,
+    ["knife"] = 4,
+    ["baseball bat"] = 5, ["bat"] = 5,
+    ["katana"] = 9, ["sword"] = 9,
+    ["nightstick"] = 3,
+    ["brass knuckles"] = 1,
+}
+
+local function getWeaponId(item)
+    if item.item_type ~= ITEM_TYPES.WEAPON then return nil end
+    local name = string.lower(item.item_name)
+    if WEAPON_MAP[name] then return WEAPON_MAP[name] end
+    return nil
+end
+
+function Inventory.equipItem(source, itemId, equipSlot)
+    local charId = getCharacterId(source)
+    if not charId then return false end
     local inv, _ = Inventory.getCharInventory(charId)
     if not inv then return false end
     local item = db.row("SELECT * FROM inventory_items WHERE id = ? AND inventory_id = ?", itemId, inv.id)
@@ -178,15 +211,21 @@ function Inventory.equipItem(charId, itemId, equipSlot)
             if otherData.equip_slot == equipSlot then
                 otherData.equip_slot = nil
                 db.exec("UPDATE inventory_items SET data = ? WHERE id = ?", serialize(otherData), other.id)
+                local wid = getWeaponId(other)
+                if wid then takeWeapon(source, wid) end
             end
         end
     end
     itemData.equip_slot = equipSlot
     db.exec("UPDATE inventory_items SET data = ? WHERE id = ?", serialize(itemData), itemId)
+    local wid = getWeaponId(item)
+    if wid then giveWeapon(source, wid, 500, true) end
     return true
 end
 
-function Inventory.unequipItem(charId, itemId)
+function Inventory.unequipItem(source, itemId)
+    local charId = getCharacterId(source)
+    if not charId then return false end
     local inv, _ = Inventory.getCharInventory(charId)
     if not inv then return false end
     local item = db.row("SELECT * FROM inventory_items WHERE id = ? AND inventory_id = ?", itemId, inv.id)
@@ -194,6 +233,8 @@ function Inventory.unequipItem(charId, itemId)
     local itemData = deserialize(item.data) or {}
     itemData.equip_slot = nil
     db.exec("UPDATE inventory_items SET data = ? WHERE id = ?", serialize(itemData), itemId)
+    local wid = getWeaponId(item)
+    if wid then takeWeapon(source, wid) end
     return true
 end
 
@@ -242,12 +283,10 @@ end)
 
 addEvent("mochi:inventory-equip", true)
 addEventHandler("mochi:inventory-equip", root, function(itemId, equipSlot)
-    local charId = getCharacterId(client)
-    if charId then Inventory.equipItem(charId, itemId, equipSlot) end
+    if client then Inventory.equipItem(client, itemId, equipSlot) end
 end)
 
 addEvent("mochi:inventory-unequip", true)
 addEventHandler("mochi:inventory-unequip", root, function(itemId)
-    local charId = getCharacterId(client)
-    if charId then Inventory.unequipItem(charId, itemId) end
+    if client then Inventory.unequipItem(client, itemId) end
 end)

@@ -42,4 +42,22 @@ end)
 addEvent("mochi:client-start", true)
 addEventHandler("mochi:client-start", root, Core.initialize)
 
+-- GPS waypoint
+local gpsBlip = nil
+addEvent("mochi:gps-set-waypoint", true)
+addEventHandler("mochi:gps-set-waypoint", root, function(x, y, z, name)
+    if gpsBlip and isElement(gpsBlip) then destroyElement(gpsBlip) end
+    gpsBlip = createBlip(x, y, z, 0, 2, 255, 0, 0, 255, 0, 99999, localPlayer)
+    if gpsBlip then
+        setElementData(gpsBlip, "gps:name", name)
+        local marker = createMarker(x, y, z - 1, "cylinder", 1.5, 255, 200, 0, 80)
+        if marker then setTimer(destroyElement, 60000, 1, marker) end
+        setTimer(function()
+            if gpsBlip and isElement(gpsBlip) then destroyElement(gpsBlip) end
+            gpsBlip = nil
+        end, 60000, 1)
+    end
+    Core.sendNotification("GPS: " .. name, 68, 136, 255, 3000)
+end)
+
 Core.initialize()

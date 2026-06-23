@@ -84,6 +84,13 @@
     <script src="interface/s-admin_panel.lua" type="server" />
     <script src="interface/c-admin_panel.lua" type="client" />
 
+    <!-- Admin Panel CEF Files -->
+    <file src="interface/admin/panel.html" />
+    <file src="interface/admin/panel.js" />
+    <file src="interface/admin/panel.css" />
+    <file src="interface/admin/chart.min.js" />
+    <browser src="interface/admin/panel.html" />
+
     <!-- Interface Layer - Inventory (DX) -->
     <script src="interface/c-inventory.lua" type="client" />
 
@@ -130,6 +137,15 @@
     <file src="interface/shops/panel.js" />
     <file src="interface/shops/panel.css" />
     <browser src="interface/shops/panel.html" />
+
+    <!-- Chat CEF Files -->
+    <file src="interface/chat/panel.html" />
+    <file src="interface/chat/panel.js" />
+    <file src="interface/chat/panel.css" />
+    <browser src="interface/chat/panel.html" />
+
+    <!-- Interface Layer - Chat CEF -->
+    <script src="interface/c-chat.lua" type="client" />
 
     <!-- Loading Screen CEF Files -->
     <file src="interface/loading/loading.html" />

@@ -86,32 +86,42 @@ function hasAdminLevel(source, level)
     return admin >= level
 end
 
+local CHAT_CEF_COLORS = {
+    info = {68, 136, 255}, success = {68, 255, 68}, error = {255, 68, 68},
+    admin = {255, 68, 255}, server = {255, 215, 0}, economy = {68, 221, 68},
+    job = {255, 170, 0}, me = {194, 162, 218}, ["do"] = {194, 162, 218},
+    ooc = {148, 204, 255}, news = {255, 215, 0}
+}
+
+local function cefChat(target, p, msg, msgType)
+    if triggerClientEvent then
+        local c = CHAT_CEF_COLORS[msgType] or {255, 255, 255}
+        local clean = msg:gsub("#%x%x%x%x%x%x", ""):gsub("%[%w+%]", function(tag) return tag end)
+        triggerClientEvent(target, "mochi:chat-cef", target, p .. " " .. clean, c[1], c[2], c[3])
+    end
+end
+
 function sendMessage(source, msgType, msg)
     local prefix = {
-        info = "#4488FF[INFO]",
-        success = "#44FF44[SUCCESS]",
-        error = "#FF4444[ERROR]",
-        admin = "#FF44FF[ADMIN]",
-        server = "#FFD700[SERVER]",
-        me = "#C2A2DA",
-        ["do"] = "#C2A2DA",
-        ooc = "#94CCFF",
-        news = "#FFD700"
+        info = "#4488FF[INFO]", success = "#44FF44[SUCCESS]", error = "#FF4444[ERROR]",
+        admin = "#FF44FF[ADMIN]", server = "#FFD700[SERVER]", me = "#C2A2DA",
+        ["do"] = "#C2A2DA", ooc = "#94CCFF", news = "#FFD700"
     }
     local p = prefix[msgType] or "#FFFFFF"
     outputChatBox(p .. " " .. msg, source, 255, 255, 255, true)
+    cefChat(source, p, msg, msgType)
 end
 
 function sendToAll(msgType, msg)
     local prefix = {
-        info = "#4488FF[INFO]",
-        success = "#44FF44[SUCCESS]",
-        error = "#FF4444[ERROR]",
-        server = "#FFD700[SERVER]",
-        news = "#FFD700[NEWS]"
+        info = "#4488FF[INFO]", success = "#44FF44[SUCCESS]", error = "#FF4444[ERROR]",
+        server = "#FFD700[SERVER]", news = "#FFD700[NEWS]"
     }
     local p = prefix[msgType] or "#FFFFFF"
     outputChatBox(p .. " " .. msg, root, 255, 255, 255, true)
+    for _, p in ipairs(getElementsByType("player")) do
+        cefChat(p, p, msg, msgType)
+    end
 end
 
 function sendToAdmins(msg)

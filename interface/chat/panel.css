@@ -1,0 +1,31 @@
+body {
+  background: transparent;
+  pointer-events: none;
+}
+#chat-box {
+  position: fixed;
+  bottom: 200px;
+  left: 12px;
+  width: 520px;
+  max-height: 260px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px;
+  background: linear-gradient(transparent, rgba(0,0,0,0.35));
+  scrollbar-width: none;
+}
+#chat-box::-webkit-scrollbar { display: none; }
+.msg {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  font-size: 13px;
+  line-height: 1.4;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.8);
+  word-break: break-word;
+  animation: fadeIn .15s ease;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}

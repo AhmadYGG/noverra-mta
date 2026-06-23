@@ -113,7 +113,37 @@ addEventHandler("onVehicleExit", root, function(player, seat)
     end
 end)
 
+-- Fuel consumption timer
+local fuelTimer = setTimer(function()
+    for _, veh in ipairs(getElementsByType("vehicle")) do
+        local fuel = getElementData(veh, "vehicle:fuel") or 100
+        if fuel > 0 and getVehicleEngineState(veh) then
+            fuel = math.max(0, fuel - 0.05)
+            setElementData(veh, "vehicle:fuel", fuel)
+            if fuel <= 0 then
+                setVehicleEngineState(veh, false)
+            end
+        end
+    end
+end, 5000, 0)
+
+function Vehicles.setFuel(veh, amount)
+    if not isElement(veh) then return end
+    local fuel = math.max(0, math.min(100, amount))
+    setElementData(veh, "vehicle:fuel", fuel)
+    local vid = getElementData(veh, "vehicle:id")
+    if vid then db.exec("UPDATE vehicles SET fuel = ? WHERE id = ?", fuel, vid) end
+end
+
+addCommandHandler("refuel", function(player)
+    local veh = getPedOccupiedVehicle(player)
+    if not veh then sendMessage(player, "error", "Kamu tidak di kendaraan."); return end
+    Vehicles.setFuel(veh, 100)
+    sendMessage(player, "success", "Kendaraan diisi penuh. ($0)")
+end)
+
 addEventHandler("onResourceStop", resourceRoot, function()
+    if fuelTimer then killTimer(fuelTimer) end
     for id, _ in pairs(spawnedVehicles) do
         Vehicles.despawn(id)
     end

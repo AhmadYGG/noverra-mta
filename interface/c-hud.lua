@@ -145,6 +145,16 @@ function renderSpeedometer()
     -- Digital speed
     dxDrawText(speed, cx - 18, cy - 14, cx + 18, cy + 10, tocolor(255, 255, 255, 240), 1.1, "default-bold", "center", "center")
     dxDrawText("KM/H", cx - 20, cy + 8, cx + 20, cy + 22, tocolor(160, 170, 190, 180), 0.5, "default-bold", "center", "center")
+
+    -- Fuel bar
+    local fuel = getElementData(veh, "vehicle:fuel") or 100
+    local fuelPct = fuel / 100
+    local fuelColor = fuelPct > 0.3 and tocolor(60, 190, 60, 230) or tocolor(220, 50, 50, 230)
+    local fbX, fbY = cx - 40, cy + 32
+    local fbW, fbH = 80, 6
+    dxDrawRectangle(fbX, fbY, fbW, fbH, tocolor(30, 35, 55, 180))
+    dxDrawRectangle(fbX, fbY, fbW * fuelPct, fbH, fuelColor)
+    dxDrawText("FUEL " .. math.floor(fuel), fbX, fbY + fbH, fbX + fbW, fbY + fbH + 14, tocolor(160, 170, 190, 180), 0.4, "default-bold", "center", "top")
 end
 
 function renderVoice()

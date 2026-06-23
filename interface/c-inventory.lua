@@ -229,7 +229,7 @@ function Inv.render()
         if Inv.modalItem.item_type == 2 or Inv.modalItem.item_type == 3 or Inv.modalItem.item_type == 4 then
             table.insert(btns, { text = "Use", action = "use" })
         end
-        if Inv.modalItem.item_type == 5 then
+        if Inv.modalItem.item_type == 5 or Inv.modalItem.item_type == 1 then
             for _, es in ipairs(Inv.equipSlots) do
                 local eitem = findEquippedItem(es.id)
                 local label = eitem and (es.name .. " *") or es.name
@@ -346,7 +346,7 @@ function Inv.handleClick(button, state, _, _, wx, wy)
         if Inv.modalItem.item_type == 2 or Inv.modalItem.item_type == 3 or Inv.modalItem.item_type == 4 then
             table.insert(btns, { text = "Use", action = "use" })
         end
-        if Inv.modalItem.item_type == 5 then
+        if Inv.modalItem.item_type == 5 or Inv.modalItem.item_type == 1 then
             for _, es in ipairs(Inv.equipSlots) do
                 table.insert(btns, { text = es.name, action = "equip_" .. es.id })
             end

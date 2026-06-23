@@ -318,12 +318,24 @@ function Commands.helpCommand(player)
 end
 
 function Commands.gpsCommand(player, _, ...)
-    local target = table.concat({ ... }, " ")
-    if target == "" then
-        sendMessage(player, "error", "Gunakan: /gps [tujuan]")
+    local args = table.concat({ ... }, " ")
+    local locations = getConfig("spawn").locations
+    if args == "" then
+        sendMessage(player, "info", "Lokasi GPS tersedia:")
+        for _, loc in ipairs(locations) do
+            outputChatBox("#FFFFFF  " .. loc.name, player, 255, 255, 255, true)
+        end
+        sendMessage(player, "info", "Gunakan: /gps [nama lokasi]")
         return
     end
-    sendMessage(player, "info", "GPS: Mencari " .. target .. "... (fitur akan datang)")
+    for _, loc in ipairs(locations) do
+        if string.find(string.lower(loc.name), string.lower(args), 1, true) then
+            triggerClientEvent(player, "mochi:gps-set-waypoint", player, loc.x, loc.y, loc.z, loc.name)
+            sendMessage(player, "success", "GPS: Menuju " .. loc.name)
+            return
+        end
+    end
+    sendMessage(player, "error", "Lokasi tidak ditemukan. Ketik /gps untuk daftar.")
 end
 
 function Commands.reportCommand(player, _, ...)
