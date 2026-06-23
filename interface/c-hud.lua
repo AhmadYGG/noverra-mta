@@ -74,11 +74,10 @@ function renderStatusCircles()
         local pct = math.min(1, math.max(0, ring[1] / 100))
 
         dxDrawCircle(x, cy, ringR, 0, 360, tocolor(30, 35, 55, 180), tocolor(30, 35, 55, 180), 48, false)
-        if pct >= 1 then
-            -- Test: colored RECTANGLE instead of circle
-            dxDrawRectangle(x - ringR, cy - ringR, ringR * 2, ringR * 2, tocolor(255, 0, 0, 255))
-        elseif pct > 0 then
-            dxDrawRectangle(x - ringR, cy - ringR, ringR * 2, ringR * 2, tocolor(255, 0, 0, 255))
+        if pct > 0 then
+            local startAngle = 270
+            local endAngle = startAngle + (360 * pct)
+            dxDrawCircle(x, cy, ringR, startAngle, endAngle, ring[2], ring[2], 48, false)
         end
         dxDrawCircle(x, cy, ringR - ringW, 0, 360, tocolor(18, 22, 34, 255), tocolor(18, 22, 34, 255), 48, false)
 

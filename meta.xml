@@ -84,8 +84,14 @@
     <script src="interface/s-admin_panel.lua" type="server" />
     <script src="interface/c-admin_panel.lua" type="client" />
 
-    <!-- Interface Layer - Inventory -->
+    <!-- Interface Layer - Inventory (DX) -->
     <script src="interface/c-inventory.lua" type="client" />
+
+    <!-- Inventory CEF Files -->
+    <file src="interface/inventory/panel.html" />
+    <file src="interface/inventory/panel.js" />
+    <file src="interface/inventory/panel.css" />
+    <browser src="interface/inventory/panel.html" />
 
     <!-- Interface Layer - Target System -->
     <script src="interface/s-target.lua" type="server" />
